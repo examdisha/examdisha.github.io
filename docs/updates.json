@@ -1,13 +1,13 @@
 {
-  "checked": "2026-12-27T06:49:13Z",
-  "success": 7,
+  "checked": "2026-12-27T12:43:39Z",
+  "success": 5,
   "total": 8,
   "posts": [
     {
       "title": "UPSC Recruitment Advertisement 16/2026 — notification; check application schedule",
       "cat": "Latest Jobs",
       "board": "UPSC",
-      "url": "https://cms.upsc.gov.in/advertisements/",
+      "url": "https://www.upsc.gov.in/uploads/2026/12/AdvtNo-16-2026-Engl-241226.pdf",
       "date": "24-12-2026"
     },
     {
@@ -75,13 +75,15 @@
       "title": "SSC — Sub Inspector Delhi Police और CAPFs 2026 Paper-I उत्तर कुंजी सूचना",
       "cat": "Answer Key",
       "board": "SSC",
-      "url": "https://ssc.gov.in/home/notice-board"
+      "url": "https://ssc.gov.in/home/notice-board",
+      "date": "15-12-2026"
     },
     {
       "title": "Coast Guard Enrolled Persons Test (CGEPT) 01/27 and 02/27 — tentative answer key notice",
       "cat": "Answer Key",
       "board": "SSC",
-      "url": "https://ssc.gov.in/home/notice-board"
+      "url": "https://ssc.gov.in/home/notice-board",
+      "date": "17-12-2026"
     },
     {
       "title": "RRB CEN 07/2026 — exam city intimation notice",
@@ -135,43 +137,43 @@
       "title": "NABARD Assistant Manager भर्ती सूचना (registration closes 11 January 2027)",
       "cat": "Latest Jobs",
       "board": "Banking",
-      "url": "https://www.ibps.in/index.php/recruitment/"
+      "url": "https://ibpsreg.ibps.in/nabrdamdec26/index.php"
     },
     {
       "title": "RCF Officer (Finance) E1 Grade भर्ती (registration closes 9 January 2027)",
       "cat": "Latest Jobs",
       "board": "Banking",
-      "url": "https://www.ibps.in/index.php/recruitment/"
+      "url": "https://ibpsreg.ibps.in/rcffodec26/"
     },
     {
       "title": "RCF Operator (Chemical) Trainee — registration closes 6 January 2027",
       "cat": "Latest Jobs",
       "board": "Banking",
-      "url": "https://www.ibps.in/index.php/recruitment/"
+      "url": "https://ibpsreg.ibps.in/rcflocedec26/"
     },
     {
       "title": "IPPBL Junior Associate and Assistant Manager — registration closes 10 January 2027",
       "cat": "Latest Jobs",
       "board": "Banking",
-      "url": "https://www.ibps.in/index.php/recruitment/"
+      "url": "https://ibpsreg.ibps.in/ippblmay26/"
     },
     {
       "title": "Bank of Maharashtra Generalist Officer Scale II — registration closes 31 December 2026",
       "cat": "Latest Jobs",
       "board": "Banking",
-      "url": "https://www.ibps.in/index.php/recruitment/"
+      "url": "https://ibpsreg.ibps.in/bomgeooct26/"
     },
     {
       "title": "CRNSSBL Junior Officer Clerical Grade — registration closes 31 December 2026",
       "cat": "Latest Jobs",
       "board": "Banking",
-      "url": "https://www.ibps.in/index.php/recruitment/"
+      "url": "https://ibpsreg.ibps.in/crnssbloct26/"
     },
     {
       "title": "SBI Specialist Cadre Officer Rajbhasha — registration closes 30 December 2026",
       "cat": "Latest Jobs",
       "board": "Banking",
-      "url": "https://www.ibps.in/index.php/recruitment/"
+      "url": "https://ibpsreg.ibps.in/sbirajmoct26/"
     },
     {
       "title": "Senior Teacher Secondary Education 2025 Social Science — provisional eligibility result for one candidate",
@@ -254,31 +256,78 @@
       "title": "CUET PG 2027 — invitation for online applications",
       "cat": "Admissions",
       "board": "NTA",
-      "url": "https://nta.ac.in/NoticeBoardArchive"
+      "url": "https://nta.ac.in/Download/Notice/Notice_20261221224400.pdf",
+      "date": "21-12-2026"
     },
     {
       "title": "CMAT 2027 — extension of online application deadline; check official notice",
       "cat": "Admissions",
       "board": "NTA",
-      "url": "https://nta.ac.in/NoticeBoardArchive"
+      "url": "https://nta.ac.in/Download/Notice/Notice_20261220153030.pdf",
+      "date": "20-12-2026"
     },
     {
       "title": "NIFTEE 2027 — advance examination city intimation",
       "cat": "Admit Card",
       "board": "NTA",
-      "url": "https://nta.ac.in/NoticeBoardArchive"
+      "url": "https://nta.ac.in/Download/Notice/Notice_20261221170648.pdf"
     },
     {
       "title": "SHRESHTA NETS 2027 — advance examination city intimation",
       "cat": "Admit Card",
       "board": "NTA",
-      "url": "https://nta.ac.in/NoticeBoardArchive"
+      "url": "https://nta.ac.in/Download/Notice/Notice_20261220115912.pdf"
     },
     {
       "title": "GDS Online Engagement Schedule-II July 2026 — shortlisted candidates List-I published",
       "cat": "Results",
       "board": "India Post",
       "url": "https://www.indiapost.gov.in/gdsonlineengagement"
+    },
+    {
+      "title": "UGC-NET December 2026 — provisional answer keys and recorded responses",
+      "cat": "Answer Key",
+      "board": "NTA",
+      "url": "https://nta.ac.in/Download/Notice/Notice_20261227162701.pdf"
+    },
+    {
+      "title": "Army Cadet College entrance examination January 2027 — exam city intimation",
+      "cat": "Admit Card",
+      "board": "NTA",
+      "url": "https://nta.ac.in/Download/Notice/Notice_20261221181802.pdf"
+    },
+    {
+      "title": "Combined Hindi Translators Examination 2026 — Paper-I result for Paper-II",
+      "cat": "Results",
+      "board": "SSC",
+      "url": "https://ssc.gov.in/",
+      "date": "17-12-2026"
+    },
+    {
+      "title": "SSC CHSL 2026 Tier-I — examination city and admission certificate notice",
+      "cat": "Admit Card",
+      "board": "SSC",
+      "url": "https://ssc.gov.in/home/notice-board?notice=5e13hhplp66nqcjht9djy",
+      "date": "23-11-2026"
+    },
+    {
+      "title": "RCF recruitment of various posts — registration closes 2 January 2027",
+      "cat": "Latest Jobs",
+      "board": "Banking",
+      "url": "https://ibpsreg.ibps.in/rcflvapdec26/"
+    },
+    {
+      "title": "DPA Assistant Executive Engineer and Assistant Traffic Manager — registration closes 4 January 2027",
+      "cat": "Latest Jobs",
+      "board": "Banking",
+      "url": "https://ibpsreg.ibps.in/dpaaaesep26/"
+    },
+    {
+      "title": "UPSC APFC EPFO recruitment test result (74 posts, advertisement 52/2025)",
+      "cat": "Results",
+      "board": "UPSC",
+      "url": "https://www.upsc.gov.in/recruitment-tests/results/?tab=1",
+      "date": "16-12-2026"
     }
   ]
 }
