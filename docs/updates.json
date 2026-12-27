@@ -1,6 +1,6 @@
 {
-  "checked": "2026-12-27T12:43:39Z",
-  "success": 5,
+  "checked": "2026-12-27T18:41:26Z",
+  "success": 6,
   "total": 8,
   "posts": [
     {
@@ -131,7 +131,7 @@
       "title": "Canara Bank — Internal Ombudsman और Chief Digital Officer भर्ती (registration closes 14 January 2027)",
       "cat": "Latest Jobs",
       "board": "Banking",
-      "url": "https://www.ibps.in/index.php/recruitment/"
+      "url": "https://ibpsreg.ibps.in/cabocdonov26/"
     },
     {
       "title": "NABARD Assistant Manager भर्ती सूचना (registration closes 11 January 2027)",
@@ -328,6 +328,27 @@
       "board": "UPSC",
       "url": "https://www.upsc.gov.in/recruitment-tests/results/?tab=1",
       "date": "16-12-2026"
+    },
+    {
+      "title": "SWAYAM July 2026 semester examination — advance city intimation for course IMB26_MG250 (not admit card)",
+      "cat": "Admit Card",
+      "board": "NTA",
+      "url": "https://nta.ac.in/Download/Notice/Notice_20261227220512.pdf",
+      "date": "27-12-2026"
+    },
+    {
+      "title": "Deputy Commandant 2025 — main list result and cutoff",
+      "cat": "Results",
+      "board": "RPSC",
+      "url": "https://rpsc.rajasthan.gov.in/",
+      "date": "22-12-2026"
+    },
+    {
+      "title": "Assistant Professor College Education 2025 Accounts and Business Statistics — reserve list and cutoff",
+      "cat": "Results",
+      "board": "RPSC",
+      "url": "https://rpsc.rajasthan.gov.in/",
+      "date": "24-12-2026"
     }
   ]
 }
