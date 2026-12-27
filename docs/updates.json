@@ -1,1 +1,40 @@
-{"checked":null,"success":0,"total":3,"posts":[]}
+{
+  "checked": "2026-12-27T06:00:00Z",
+  "success": 2,
+  "total": 2,
+  "posts": [
+    {
+      "title": "Canara Bank — Internal Ombudsman और Chief Digital Officer भर्ती",
+      "cat": "Latest Jobs",
+      "board": "Banking",
+      "url": "https://www.ibps.in/index.php/recruitment/",
+      "date": "24-12-2026"
+    },
+    {
+      "title": "NABARD Assistant Manager भर्ती सूचना",
+      "cat": "Latest Jobs",
+      "board": "Banking",
+      "url": "https://www.ibps.in/index.php/recruitment/",
+      "date": "23-12-2026"
+    },
+    {
+      "title": "RCF Officer (Finance) E1 Grade भर्ती",
+      "cat": "Latest Jobs",
+      "board": "Banking",
+      "url": "https://www.ibps.in/index.php/recruitment/",
+      "date": "24-12-2026"
+    },
+    {
+      "title": "SSC — Sub Inspector Delhi Police और CAPFs 2026 Paper-I उत्तर कुंजी सूचना",
+      "cat": "Answer Key",
+      "board": "SSC",
+      "url": "https://ssc.gov.in/home/notice-board"
+    },
+    {
+      "title": "SSC — Senior Secretariat Assistant / UDC 2025 Part I परिणाम सूचना",
+      "cat": "Results",
+      "board": "SSC",
+      "url": "https://ssc.gov.in/home/notice-board"
+    }
+  ]
+}
