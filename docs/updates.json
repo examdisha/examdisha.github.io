@@ -1,28 +1,75 @@
 {
-  "checked": "2026-12-27T06:00:00Z",
-  "success": 2,
-  "total": 2,
+  "checked": "2026-12-27T06:49:13Z",
+  "success": 7,
+  "total": 8,
   "posts": [
     {
-      "title": "Canara Bank — Internal Ombudsman और Chief Digital Officer भर्ती",
+      "title": "UPSC Recruitment Advertisement 16/2026 — notification; check application schedule",
       "cat": "Latest Jobs",
-      "board": "Banking",
-      "url": "https://www.ibps.in/index.php/recruitment/",
+      "board": "UPSC",
+      "url": "https://cms.upsc.gov.in/advertisements/",
       "date": "24-12-2026"
     },
     {
-      "title": "NABARD Assistant Manager भर्ती सूचना",
+      "title": "UPSC Recruitment Advertisement 15/2026 — notification; check application schedule",
       "cat": "Latest Jobs",
-      "board": "Banking",
-      "url": "https://www.ibps.in/index.php/recruitment/",
-      "date": "23-12-2026"
+      "board": "UPSC",
+      "url": "https://cms.upsc.gov.in/advertisements/",
+      "date": "11-12-2026"
     },
     {
-      "title": "RCF Officer (Finance) E1 Grade भर्ती",
-      "cat": "Latest Jobs",
-      "board": "Banking",
-      "url": "https://www.ibps.in/index.php/recruitment/",
+      "title": "Examiner of Trade Marks and Geographical Indications — e-admit card notice",
+      "cat": "Admit Card",
+      "board": "UPSC",
+      "url": "https://cms.upsc.gov.in/latest-updates/recruitment-test/27568/",
       "date": "24-12-2026"
+    },
+    {
+      "title": "Additional Government Advocate — e-admit card notice",
+      "cat": "Admit Card",
+      "board": "UPSC",
+      "url": "https://cms.upsc.gov.in/latest-updates/recruitment-test/6244/",
+      "date": "24-12-2026"
+    },
+    {
+      "title": "Scientist-B (Atmospheric Sciences) — recruitment test result",
+      "cat": "Results",
+      "board": "UPSC",
+      "url": "https://cms.upsc.gov.in/recruitment-tests/results/",
+      "date": "18-12-2026"
+    },
+    {
+      "title": "Assistant Director Grade-I (IEDS), Metal Finishing — recruitment test result",
+      "cat": "Results",
+      "board": "UPSC",
+      "url": "https://cms.upsc.gov.in/recruitment-tests/results/",
+      "date": "18-12-2026"
+    },
+    {
+      "title": "Senior Secretariat Assistant / UDC LDCE 2025 — Paper-I of Part I result",
+      "cat": "Results",
+      "board": "SSC",
+      "url": "https://ssc.gov.in/home/candidate-result?pfrom=news",
+      "date": "16-12-2026"
+    },
+    {
+      "title": "Combined Hindi Translators Examination 2025 — final result",
+      "cat": "Results",
+      "board": "SSC",
+      "url": "https://ssc.gov.in/home/candidate-result?pfrom=news",
+      "date": "14-12-2026"
+    },
+    {
+      "title": "CHSL 2025 Tier-II — final answer keys, responses and marks notice",
+      "cat": "Answer Key",
+      "board": "SSC",
+      "url": "https://ssc.gov.in/home/answer-key"
+    },
+    {
+      "title": "Constable GD and Rifleman 2026 — final answer keys and marks notice",
+      "cat": "Answer Key",
+      "board": "SSC",
+      "url": "https://ssc.gov.in/home/answer-key"
     },
     {
       "title": "SSC — Sub Inspector Delhi Police और CAPFs 2026 Paper-I उत्तर कुंजी सूचना",
@@ -31,10 +78,207 @@
       "url": "https://ssc.gov.in/home/notice-board"
     },
     {
-      "title": "SSC — Senior Secretariat Assistant / UDC 2025 Part I परिणाम सूचना",
-      "cat": "Results",
+      "title": "Coast Guard Enrolled Persons Test (CGEPT) 01/27 and 02/27 — tentative answer key notice",
+      "cat": "Answer Key",
       "board": "SSC",
       "url": "https://ssc.gov.in/home/notice-board"
+    },
+    {
+      "title": "RRB CEN 07/2026 — exam city intimation notice",
+      "cat": "Admit Card",
+      "board": "Railway",
+      "url": "https://rrb.indianrailways.gov.in/ajmer",
+      "date": "25-12-2026"
+    },
+    {
+      "title": "RRB CEN 06/2026 — e-call letters notice",
+      "cat": "Admit Card",
+      "board": "Railway",
+      "url": "https://rrb.indianrailways.gov.in/ajmer",
+      "date": "19-12-2026"
+    },
+    {
+      "title": "RRB Ajmer CEN 04/2026 — exam results",
+      "cat": "Results",
+      "board": "Railway",
+      "url": "https://rrb.indianrailways.gov.in/ajmer",
+      "date": "21-12-2026"
+    },
+    {
+      "title": "RRB Ajmer CEN 03/2026 — exam results",
+      "cat": "Results",
+      "board": "Railway",
+      "url": "https://rrb.indianrailways.gov.in/ajmer",
+      "date": "19-12-2026"
+    },
+    {
+      "title": "RRB Chennai CEN 06/2025 — exam results",
+      "cat": "Results",
+      "board": "Railway",
+      "url": "https://rrb.indianrailways.gov.in/chennai",
+      "date": "22-12-2026"
+    },
+    {
+      "title": "RRB CEN 05/2026 — objection tracker notice (check availability)",
+      "cat": "Answer Key",
+      "board": "Railway",
+      "url": "https://rrb.indianrailways.gov.in/ajmer",
+      "date": "08-12-2026"
+    },
+    {
+      "title": "Canara Bank — Internal Ombudsman और Chief Digital Officer भर्ती (registration closes 14 January 2027)",
+      "cat": "Latest Jobs",
+      "board": "Banking",
+      "url": "https://www.ibps.in/index.php/recruitment/"
+    },
+    {
+      "title": "NABARD Assistant Manager भर्ती सूचना (registration closes 11 January 2027)",
+      "cat": "Latest Jobs",
+      "board": "Banking",
+      "url": "https://www.ibps.in/index.php/recruitment/"
+    },
+    {
+      "title": "RCF Officer (Finance) E1 Grade भर्ती (registration closes 9 January 2027)",
+      "cat": "Latest Jobs",
+      "board": "Banking",
+      "url": "https://www.ibps.in/index.php/recruitment/"
+    },
+    {
+      "title": "RCF Operator (Chemical) Trainee — registration closes 6 January 2027",
+      "cat": "Latest Jobs",
+      "board": "Banking",
+      "url": "https://www.ibps.in/index.php/recruitment/"
+    },
+    {
+      "title": "IPPBL Junior Associate and Assistant Manager — registration closes 10 January 2027",
+      "cat": "Latest Jobs",
+      "board": "Banking",
+      "url": "https://www.ibps.in/index.php/recruitment/"
+    },
+    {
+      "title": "Bank of Maharashtra Generalist Officer Scale II — registration closes 31 December 2026",
+      "cat": "Latest Jobs",
+      "board": "Banking",
+      "url": "https://www.ibps.in/index.php/recruitment/"
+    },
+    {
+      "title": "CRNSSBL Junior Officer Clerical Grade — registration closes 31 December 2026",
+      "cat": "Latest Jobs",
+      "board": "Banking",
+      "url": "https://www.ibps.in/index.php/recruitment/"
+    },
+    {
+      "title": "SBI Specialist Cadre Officer Rajbhasha — registration closes 30 December 2026",
+      "cat": "Latest Jobs",
+      "board": "Banking",
+      "url": "https://www.ibps.in/index.php/recruitment/"
+    },
+    {
+      "title": "Senior Teacher Secondary Education 2025 Social Science — provisional eligibility result for one candidate",
+      "cat": "Results",
+      "board": "RPSC",
+      "url": "https://rpsc.rajasthan.gov.in/",
+      "date": "24-12-2026"
+    },
+    {
+      "title": "Assistant Professor College Education 2025 Music Vocal — result",
+      "cat": "Results",
+      "board": "RPSC",
+      "url": "https://rpsc.rajasthan.gov.in/",
+      "date": "24-12-2026"
+    },
+    {
+      "title": "Assistant Professor College Education 2025 Accounts and Business Statistics — main list and cutoff",
+      "cat": "Results",
+      "board": "RPSC",
+      "url": "https://rpsc.rajasthan.gov.in/",
+      "date": "24-12-2026"
+    },
+    {
+      "title": "Inspector of Factories 2025 Chemical — provisional eligibility result and cutoff",
+      "cat": "Results",
+      "board": "RPSC",
+      "url": "https://rpsc.rajasthan.gov.in/",
+      "date": "23-12-2026"
+    },
+    {
+      "title": "Vice Principal / Superintendent ITI 2024 — main list and cutoff",
+      "cat": "Results",
+      "board": "RPSC",
+      "url": "https://rpsc.rajasthan.gov.in/",
+      "date": "22-12-2026"
+    },
+    {
+      "title": "Rajasthan State and Subordinate Services Combined Exam 2026 — prelims result and cutoff for mains",
+      "cat": "Results",
+      "board": "RPSC",
+      "url": "https://rpsc.rajasthan.gov.in/",
+      "date": "21-12-2026"
+    },
+    {
+      "title": "Rajasthan State and Subordinate Services Combined Preliminary Exam 2026 — final answer key",
+      "cat": "Answer Key",
+      "board": "RPSC",
+      "url": "https://rpsc.rajasthan.gov.in/viewcommon?Slice=AK",
+      "date": "22-12-2026"
+    },
+    {
+      "title": "School Lecturer Special Education 2026 Paper-I General Studies — model answer key",
+      "cat": "Answer Key",
+      "board": "RPSC",
+      "url": "https://rpsc.rajasthan.gov.in/viewcommon?Slice=AK",
+      "date": "21-12-2026"
+    },
+    {
+      "title": "School Lecturer Special Education 2026 Paper-II — model answer key",
+      "cat": "Answer Key",
+      "board": "RPSC",
+      "url": "https://rpsc.rajasthan.gov.in/viewcommon?Slice=AK",
+      "date": "21-12-2026"
+    },
+    {
+      "title": "Rajasthan State and Subordinate Services Combined Mains 2026 — Hindi syllabus",
+      "cat": "Syllabus",
+      "board": "RPSC",
+      "url": "https://rpsc.rajasthan.gov.in/viewcommon?Slice=SL",
+      "date": "09-01-2026"
+    },
+    {
+      "title": "Rajasthan State and Subordinate Services Combined Mains 2026 — English syllabus",
+      "cat": "Syllabus",
+      "board": "RPSC",
+      "url": "https://rpsc.rajasthan.gov.in/viewcommon?Slice=SL",
+      "date": "09-01-2026"
+    },
+    {
+      "title": "CUET PG 2027 — invitation for online applications",
+      "cat": "Admissions",
+      "board": "NTA",
+      "url": "https://nta.ac.in/NoticeBoardArchive"
+    },
+    {
+      "title": "CMAT 2027 — extension of online application deadline; check official notice",
+      "cat": "Admissions",
+      "board": "NTA",
+      "url": "https://nta.ac.in/NoticeBoardArchive"
+    },
+    {
+      "title": "NIFTEE 2027 — advance examination city intimation",
+      "cat": "Admit Card",
+      "board": "NTA",
+      "url": "https://nta.ac.in/NoticeBoardArchive"
+    },
+    {
+      "title": "SHRESHTA NETS 2027 — advance examination city intimation",
+      "cat": "Admit Card",
+      "board": "NTA",
+      "url": "https://nta.ac.in/NoticeBoardArchive"
+    },
+    {
+      "title": "GDS Online Engagement Schedule-II July 2026 — shortlisted candidates List-I published",
+      "cat": "Results",
+      "board": "India Post",
+      "url": "https://www.indiapost.gov.in/gdsonlineengagement"
     }
   ]
 }
