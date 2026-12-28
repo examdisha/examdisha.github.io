@@ -1,8 +1,49 @@
 {
-  "checked": "2026-12-28T12:50:10.980Z",
-  "success": 5,
+  "checked": "2026-12-28T18:49:46Z",
+  "success": 6,
   "total": 8,
   "posts": [
+    {
+      "title": "CMAT 2027 — application correction window 29–31 December 2026 (until 11:50 PM)",
+      "cat": "Admissions",
+      "board": "NTA",
+      "url": "https://nta.ac.in/Download/Notice/Notice_20261228183106.pdf",
+      "date": "28-12-2026"
+    },
+    {
+      "title": "Army Cadet College ACC (10+2) / ACC (Graduate) January 2027 — admit cards released",
+      "cat": "Admit Card",
+      "board": "NTA",
+      "url": "https://nta.ac.in/Download/Notice/Notice_20261228203515.pdf"
+    },
+    {
+      "title": "Assistant Engineer Combined Competitive Mains Exam 2024 — result preamble",
+      "cat": "Results",
+      "board": "RPSC",
+      "url": "https://rpsc.rajasthan.gov.in/",
+      "date": "28-12-2026"
+    },
+    {
+      "title": "PTI and Librarian (Sanskrit College Education) 2024 — Librarian main list result and cutoff",
+      "cat": "Results",
+      "board": "RPSC",
+      "url": "https://rpsc.rajasthan.gov.in/",
+      "date": "28-12-2026"
+    },
+    {
+      "title": "PTI and Librarian (Sanskrit College Education) 2024 — Librarian reserve list result and cutoff",
+      "cat": "Results",
+      "board": "RPSC",
+      "url": "https://rpsc.rajasthan.gov.in/",
+      "date": "28-12-2026"
+    },
+    {
+      "title": "School Lecturer Special Education 2026 — reopening of objections to model answer keys for Papers I and II",
+      "cat": "Answer Key",
+      "board": "RPSC",
+      "url": "https://rpsc.rajasthan.gov.in/",
+      "date": "28-12-2026"
+    },
     {
       "title": "My NTA Profile — one-time registration for NTA examinations",
       "cat": "Admissions",
@@ -10,17 +51,17 @@
       "url": "https://nta.ac.in/Download/Notice/Notice_20261225195503.pdf"
     },
     {
-      "title": "UPSC Recruitment Advertisement 16/2026 — notification; check application schedule",
+      "title": "UPSC Recruitment Advertisement 16/2026 — applications open 14 January 2027, close 3 February 2027",
       "cat": "Latest Jobs",
       "board": "UPSC",
       "url": "https://www.upsc.gov.in/uploads/2026/12/AdvtNo-16-2026-Engl-241226.pdf",
       "date": "24-12-2026"
     },
     {
-      "title": "UPSC Recruitment Advertisement 15/2026 — notification; check application schedule",
+      "title": "UPSC Recruitment Advertisement 15/2026 — applications close 1 January 2027",
       "cat": "Latest Jobs",
       "board": "UPSC",
-      "url": "https://cms.upsc.gov.in/advertisements/",
+      "url": "https://www.upsc.gov.in/uploads/2026/12/AdvtNo-15-2026-Engl-111226.pdf",
       "date": "11-12-2026"
     },
     {
@@ -66,10 +107,11 @@
       "date": "14-12-2026"
     },
     {
-      "title": "CHSL 2025 Tier-II — final answer keys, responses and marks notice",
+      "title": "CHSL 2025 Tier-II — final answer keys and marks (access window closed 16 December 2026)",
       "cat": "Answer Key",
       "board": "SSC",
-      "url": "https://ssc.gov.in/home/answer-key"
+      "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/answer_key_17112026.pdf",
+      "date": "17-11-2026"
     },
     {
       "title": "Constable GD and Rifleman 2026 — final answer keys and marks notice (access window closed 17 November 2026)",
