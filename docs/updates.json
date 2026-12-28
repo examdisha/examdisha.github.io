@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-27T18:41:26Z",
+  "checked": "2026-12-28T00:43:04Z",
   "success": 6,
   "total": 8,
   "posts": [
@@ -186,14 +186,14 @@
       "title": "Assistant Professor College Education 2025 Music Vocal — result",
       "cat": "Results",
       "board": "RPSC",
-      "url": "https://rpsc.rajasthan.gov.in/",
+      "url": "https://rpsc.rajasthan.gov.in/viewcommon?Pie=347&Slice=RL",
       "date": "24-12-2026"
     },
     {
       "title": "Assistant Professor College Education 2025 Accounts and Business Statistics — main list and cutoff",
       "cat": "Results",
       "board": "RPSC",
-      "url": "https://rpsc.rajasthan.gov.in/",
+      "url": "https://rpsc.rajasthan.gov.in/viewcommon?Pie=347&Slice=RL",
       "date": "24-12-2026"
     },
     {
@@ -347,8 +347,27 @@
       "title": "Assistant Professor College Education 2025 Accounts and Business Statistics — reserve list and cutoff",
       "cat": "Results",
       "board": "RPSC",
-      "url": "https://rpsc.rajasthan.gov.in/",
+      "url": "https://rpsc.rajasthan.gov.in/viewcommon?Pie=347&Slice=RL",
       "date": "24-12-2026"
+    },
+    {
+      "title": "Direct Recruitment of Various Posts (Advertisement No. RECTT/2/NSC/2026) — registration closes 8 January 2027",
+      "cat": "Latest Jobs",
+      "board": "Banking",
+      "url": "https://ibpsreg.ibps.in/nseclnove26/"
+    },
+    {
+      "title": "Assistant Professor Sanskrit College Education 2024 Hindi — revised interview qualification result and cutoff",
+      "cat": "Results",
+      "board": "RPSC",
+      "url": "https://rpsc.rajasthan.gov.in/viewcommon?Pie=305&Slice=RL",
+      "date": "23-12-2026"
+    },
+    {
+      "title": "CUET PG 2027 — Aadhaar, UDID and category certificate advisory before application",
+      "cat": "Admissions",
+      "board": "NTA",
+      "url": "https://nta.ac.in/Download/Notice/Notice_20261216132607.pdf"
     }
   ]
 }
