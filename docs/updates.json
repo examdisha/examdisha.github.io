@@ -1,6 +1,6 @@
 {
-  "checked": "2026-12-28T00:43:04Z",
-  "success": 6,
+  "checked": "2026-12-28T06:44:32Z",
+  "success": 5,
   "total": 8,
   "posts": [
     {
@@ -368,6 +368,69 @@
       "cat": "Admissions",
       "board": "NTA",
       "url": "https://nta.ac.in/Download/Notice/Notice_20261216132607.pdf"
+    },
+    {
+      "title": "JEE Main 2027 Session 1 — candidature withdrawal with partial application fee refund",
+      "cat": "Admissions",
+      "board": "NTA",
+      "url": "https://nta.ac.in/Download/Notice/Notice_20261224183448.pdf",
+      "date": "24-12-2026"
+    },
+    {
+      "title": "Assistant Director Grade-I (IEDS), Chemical — recruitment test result",
+      "cat": "Results",
+      "board": "UPSC",
+      "url": "https://cms.upsc.gov.in/recruitment-tests/results/",
+      "date": "18-12-2026"
+    },
+    {
+      "title": "Assistant Director Grade-I (IEDS), Leather & Footwear — recruitment test result",
+      "cat": "Results",
+      "board": "UPSC",
+      "url": "https://cms.upsc.gov.in/recruitment-tests/results/",
+      "date": "18-12-2026"
+    },
+    {
+      "title": "Assistant Director Grade-I (IEDS), Hosiery — recruitment test result",
+      "cat": "Results",
+      "board": "UPSC",
+      "url": "https://cms.upsc.gov.in/recruitment-tests/results/",
+      "date": "18-12-2026"
+    },
+    {
+      "title": "Assistant Director Grade-I (IEDS), Food — recruitment test result",
+      "cat": "Results",
+      "board": "UPSC",
+      "url": "https://cms.upsc.gov.in/recruitment-tests/results/",
+      "date": "18-12-2026"
+    },
+    {
+      "title": "Assistant Director Grade-II (IEDS), Leather & Footwear — recruitment test result",
+      "cat": "Results",
+      "board": "UPSC",
+      "url": "https://cms.upsc.gov.in/recruitment-tests/results/",
+      "date": "18-12-2026"
+    },
+    {
+      "title": "Assistant Director Grade-II (IEDS), Hosiery — recruitment test result",
+      "cat": "Results",
+      "board": "UPSC",
+      "url": "https://cms.upsc.gov.in/recruitment-tests/results/",
+      "date": "18-12-2026"
+    },
+    {
+      "title": "Assistant Director Grade-II (IEDS), Chemical — recruitment test result",
+      "cat": "Results",
+      "board": "UPSC",
+      "url": "https://cms.upsc.gov.in/recruitment-tests/results/",
+      "date": "18-12-2026"
+    },
+    {
+      "title": "Assistant Director Grade-II (IEDS), Food — recruitment test result",
+      "cat": "Results",
+      "board": "UPSC",
+      "url": "https://cms.upsc.gov.in/recruitment-tests/results/",
+      "date": "18-12-2026"
     }
   ]
 }
