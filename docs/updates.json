@@ -1,8 +1,14 @@
 {
-  "checked": "2026-12-28T06:44:32Z",
+  "checked": "2026-12-28T12:50:10.980Z",
   "success": 5,
   "total": 8,
   "posts": [
+    {
+      "title": "My NTA Profile — one-time registration for NTA examinations",
+      "cat": "Admissions",
+      "board": "NTA",
+      "url": "https://nta.ac.in/Download/Notice/Notice_20261225195503.pdf"
+    },
     {
       "title": "UPSC Recruitment Advertisement 16/2026 — notification; check application schedule",
       "cat": "Latest Jobs",
@@ -66,10 +72,11 @@
       "url": "https://ssc.gov.in/home/answer-key"
     },
     {
-      "title": "Constable GD and Rifleman 2026 — final answer keys and marks notice",
+      "title": "Constable GD and Rifleman 2026 — final answer keys and marks notice (access window closed 17 November 2026)",
       "cat": "Answer Key",
       "board": "SSC",
-      "url": "https://ssc.gov.in/home/answer-key"
+      "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_03112026.pdf",
+      "date": "03-11-2026"
     },
     {
       "title": "SSC — Sub Inspector Delhi Police और CAPFs 2026 Paper-I उत्तर कुंजी सूचना",
@@ -77,13 +84,6 @@
       "board": "SSC",
       "url": "https://ssc.gov.in/home/notice-board",
       "date": "15-12-2026"
-    },
-    {
-      "title": "Coast Guard Enrolled Persons Test (CGEPT) 01/27 and 02/27 — tentative answer key notice",
-      "cat": "Answer Key",
-      "board": "SSC",
-      "url": "https://ssc.gov.in/home/notice-board",
-      "date": "17-12-2026"
     },
     {
       "title": "RRB CEN 07/2026 — exam city intimation notice",
