@@ -1,8 +1,36 @@
 {
-  "checked": "2026-12-28T18:49:46Z",
-  "success": 6,
+  "checked": "2026-12-29T00:42:47Z",
+  "success": 5,
   "total": 8,
   "posts": [
+    {
+      "title": "IBPS CRP PO/MT XVI — corrigendum and updated vacancies (not a new application window)",
+      "cat": "Latest Jobs",
+      "board": "Banking",
+      "url": "https://www.ibps.in/index.php/management-trainees-xvi/",
+      "date": "24-12-2026"
+    },
+    {
+      "title": "IBPS CRP Specialist Officers XVI — corrigendum and updated vacancies (not a new application window)",
+      "cat": "Latest Jobs",
+      "board": "Banking",
+      "url": "https://www.ibps.in/index.php/specialist-officers-xvi/",
+      "date": "24-12-2026"
+    },
+    {
+      "title": "IBPS CRP CSA XVI — revised indicative vacancies corrigendum (not a new application window)",
+      "cat": "Latest Jobs",
+      "board": "Banking",
+      "url": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA_XVI_23.12.2026.pdf",
+      "date": "23-12-2026"
+    },
+    {
+      "title": "Sub Inspector / Platoon Commander 2025 — interview letter through Phase V",
+      "cat": "Admit Card",
+      "board": "RPSC",
+      "url": "https://rpsc.rajasthan.gov.in/viewcommon?LinkType=I&Slice=EL",
+      "date": "28-12-2026"
+    },
     {
       "title": "CMAT 2027 — application correction window 29–31 December 2026 (until 11:50 PM)",
       "cat": "Admissions",
@@ -412,7 +440,7 @@
       "url": "https://nta.ac.in/Download/Notice/Notice_20261216132607.pdf"
     },
     {
-      "title": "JEE Main 2027 Session 1 — candidature withdrawal with partial application fee refund",
+      "title": "JEE Main 2027 Session 1 — candidature withdrawal with partial refund (window closed 28 December 2026)",
       "cat": "Admissions",
       "board": "NTA",
       "url": "https://nta.ac.in/Download/Notice/Notice_20261224183448.pdf",
