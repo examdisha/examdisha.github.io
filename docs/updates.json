@@ -1,8 +1,36 @@
 {
-  "checked": "2026-12-29T00:42:47Z",
-  "success": 5,
+  "checked": "2026-12-29T06:49:47Z",
+  "success": 6,
   "total": 8,
   "posts": [
+    {
+      "title": "Assistant Professor, Librarian and PTI (College Education) Exam 2023 — Economics result preamble against rejected candidate(s)",
+      "cat": "Results",
+      "board": "RPSC",
+      "url": "https://rpsc.rajasthan.gov.in/Static/Result/F90B66FB068A48D9AB100B05D111C311.pdf",
+      "date": "29-12-2026"
+    },
+    {
+      "title": "Assistant Professor, Librarian and PTI (College Education) Exam 2023 — Botany result preamble against rejected candidate(s)",
+      "cat": "Results",
+      "board": "RPSC",
+      "url": "https://rpsc.rajasthan.gov.in/Static/Result/218904D1C683491BA981A20044256A15.pdf",
+      "date": "29-12-2026"
+    },
+    {
+      "title": "Assistant Professor, Librarian and PTI (College Education) Exam 2023 — Sanskrit result preamble against rejected candidate(s)",
+      "cat": "Results",
+      "board": "RPSC",
+      "url": "https://rpsc.rajasthan.gov.in/Static/Result/B9124C62F1E14F03A2B458AB14279991.pdf",
+      "date": "29-12-2026"
+    },
+    {
+      "title": "Assistant Professor, Librarian and PTI (College Education) Exam 2023 — Home Science result preamble against rejected candidate(s)",
+      "cat": "Results",
+      "board": "RPSC",
+      "url": "https://rpsc.rajasthan.gov.in/Static/Result/36AD4E21681E43E7B293291B65D45113.pdf",
+      "date": "29-12-2026"
+    },
     {
       "title": "IBPS CRP PO/MT XVI — corrigendum and updated vacancies (not a new application window)",
       "cat": "Latest Jobs",
