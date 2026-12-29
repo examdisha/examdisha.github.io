@@ -1,8 +1,34 @@
 {
-  "checked": "2026-12-29T06:49:47Z",
+  "checked": "2026-12-29T12:42:54Z",
   "success": 6,
   "total": 8,
   "posts": [
+    {
+      "title": "RPSC Assistant Professor Sanskrit, College Education — interview letter (Advertisement 10/2025-26)",
+      "cat": "Admit Card",
+      "board": "RPSC",
+      "url": "https://rpsc.rajasthan.gov.in/viewcommon?LinkType=I&Slice=EL",
+      "date": "29-12-2026"
+    },
+    {
+      "title": "Oriental Insurance Administrative Officers Scale I — registration closes 12 January 2027",
+      "cat": "Latest Jobs",
+      "board": "Banking",
+      "url": "https://ibpsreg.ibps.in/oiclaoapr26/"
+    },
+    {
+      "title": "United India Insurance Assistant recruitment — registration closes 14 January 2027",
+      "cat": "Latest Jobs",
+      "board": "Banking",
+      "url": "https://ibpsreg.ibps.in/uiiclajul26/"
+    },
+    {
+      "title": "IBPS CRP CSA XVI — online preliminary examination scores",
+      "cat": "Results",
+      "board": "Banking",
+      "url": "https://www.ibps.in/index.php/clerical-cadre-xvi/",
+      "date": "23-12-2026"
+    },
     {
       "title": "Assistant Professor, Librarian and PTI (College Education) Exam 2023 — Economics result preamble against rejected candidate(s)",
       "cat": "Results",
@@ -405,7 +431,7 @@
       "title": "SSC CHSL 2026 Tier-I — examination city and admission certificate notice",
       "cat": "Admit Card",
       "board": "SSC",
-      "url": "https://ssc.gov.in/home/notice-board?notice=5e13hhplp66nqcjht9djy",
+      "url": "https://ssc.gov.in/api/attachment/uploads%5CmasterData%5CNoticeBoards%5Cnotice_23112026.pdf",
       "date": "23-11-2026"
     },
     {
