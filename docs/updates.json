@@ -1,8 +1,59 @@
 {
-  "checked": "2026-12-30T12:46:37Z",
+  "checked": "2026-12-31T12:49:18Z",
   "success": 5,
   "total": 8,
   "posts": [
+    {
+      "title": "IBPS CRP RRB XIV — Office Assistants provisional allotment under reserve list",
+      "cat": "Results",
+      "board": "Banking",
+      "url": "https://www.ibps.in/index.php/rural-bank-xiv/",
+      "date": "31-12-2026"
+    },
+    {
+      "title": "NaBFID Senior Analyst Grade officers (regular) — registration closes 21 January 2027",
+      "cat": "Latest Jobs",
+      "board": "Banking",
+      "url": "https://ibpsreg.ibps.in/nabsagnov26/"
+    },
+    {
+      "title": "NaBFID Senior Analyst Grade officers (contract) — registration closes 21 January 2027",
+      "cat": "Latest Jobs",
+      "board": "Banking",
+      "url": "https://ibpsreg.ibps.in/naboftnov26/"
+    },
+    {
+      "title": "Joint CSIR UGC NET December 2026 — provisional answer keys and recorded responses",
+      "cat": "Answer Key",
+      "board": "NTA",
+      "url": "https://nta.ac.in/Download/Notice/Notice_20261231174821.pdf"
+    },
+    {
+      "title": "JEE Main 2027 Session 1 — examination schedule",
+      "cat": "Admissions",
+      "board": "NTA",
+      "url": "https://nta.ac.in/Download/Notice/Notice_20261231171806.pdf"
+    },
+    {
+      "title": "JEE Main 2027 Session 1 — scribe details submission until 4 January 2027",
+      "cat": "Admissions",
+      "board": "NTA",
+      "url": "https://nta.ac.in/Download/Notice/Notice_20261231162503.pdf",
+      "date": "31-12-2026"
+    },
+    {
+      "title": "RMSCET December 2026 — provisional answer keys and OMR responses; challenges until 2 January 2027",
+      "cat": "Answer Key",
+      "board": "NTA",
+      "url": "https://nta.ac.in/Download/Notice/Notice_20261231151433.pdf",
+      "date": "31-12-2026"
+    },
+    {
+      "title": "JEE Main 2027 Session 1 — advance examination city intimation (not admit card)",
+      "cat": "Admit Card",
+      "board": "NTA",
+      "url": "https://nta.ac.in/Download/Notice/Notice_20261230203620.pdf"
+    },
     {
       "title": "Deputy Commandant 2025 — main merit list",
       "cat": "Results",
@@ -385,7 +436,7 @@
       "url": "https://ibpsreg.ibps.in/crnssbloct26/"
     },
     {
-      "title": "SBI Specialist Cadre Officer Rajbhasha — registration closes 30 December 2026",
+      "title": "SBI Specialist Cadre Officer Rajbhasha — registration closed 30 December 2026",
       "cat": "Latest Jobs",
       "board": "Banking",
       "url": "https://ibpsreg.ibps.in/sbirajmoct26/"
@@ -621,27 +672,6 @@
     },
     {
       "title": "Assistant Director Grade-II (IEDS), Leather & Footwear — recruitment test result",
-      "cat": "Results",
-      "board": "UPSC",
-      "url": "https://cms.upsc.gov.in/recruitment-tests/results/",
-      "date": "18-12-2026"
-    },
-    {
-      "title": "Assistant Director Grade-II (IEDS), Hosiery — recruitment test result",
-      "cat": "Results",
-      "board": "UPSC",
-      "url": "https://cms.upsc.gov.in/recruitment-tests/results/",
-      "date": "18-12-2026"
-    },
-    {
-      "title": "Assistant Director Grade-II (IEDS), Chemical — recruitment test result",
-      "cat": "Results",
-      "board": "UPSC",
-      "url": "https://cms.upsc.gov.in/recruitment-tests/results/",
-      "date": "18-12-2026"
-    },
-    {
-      "title": "Assistant Director Grade-II (IEDS), Food — recruitment test result",
       "cat": "Results",
       "board": "UPSC",
       "url": "https://cms.upsc.gov.in/recruitment-tests/results/",
