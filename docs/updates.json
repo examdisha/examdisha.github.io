@@ -1,8 +1,36 @@
 {
-  "checked": "2026-12-31T18:46:50Z",
-  "success": 4,
+  "checked": "2027-01-01T06:42:09Z",
+  "success": 6,
   "total": 8,
   "posts": [
+    {
+      "title": "IBPS Professor and Deputy Manager – AI Application Developer (regular), advertisement IBPS/2026-27/07 — applications 1–14 January 2027",
+      "cat": "Latest Jobs",
+      "board": "Banking",
+      "url": "https://www.ibps.in/wp-content/uploads/1.ADVERTISEMENT_FOR_PROFESSOR_AND_DM-AI_APPLICATION_DEVELOPER.pdf",
+      "date": "01-01-2027"
+    },
+    {
+      "title": "IBPS Executive Secretary to Director and Chief Hindi Officer (contract), advertisement IBPS/2026-27/08 — applications 1–14 January 2027",
+      "cat": "Latest Jobs",
+      "board": "Banking",
+      "url": "https://www.ibps.in/wp-content/uploads/ADVERTISEMENT_FOR_EXEC_SECT__CH_HINDI_OFFICER_ON_CONTRACT_2.pdf",
+      "date": "01-01-2027"
+    },
+    {
+      "title": "UPSC CBI Deputy Superintendent of Police Limited Departmental Competitive Examination 2027 — applications close 5 January 2027",
+      "cat": "Latest Jobs",
+      "board": "UPSC",
+      "url": "https://www.upsc.gov.in/uploads/2026/11/Notif-CBI-DSP-LDCE-2027-Engl-161226.pdf",
+      "date": "16-12-2026"
+    },
+    {
+      "title": "SSC Grade C Stenographers LDCE 2026 corrigendum — online applications closed; printed applications due 5 January 2027 (specified remote locations 12 January)",
+      "cat": "Latest Jobs",
+      "board": "SSC",
+      "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Corrigendum_English_04122026.pdf",
+      "date": "04-12-2026"
+    },
     {
       "title": "IBPS CRP RRB XIV — Office Assistants provisional allotment under reserve list",
       "cat": "Results",
@@ -345,10 +373,10 @@
       "date": "03-11-2026"
     },
     {
-      "title": "SSC — Sub Inspector Delhi Police और CAPFs 2026 Paper-I उत्तर कुंजी सूचना",
+      "title": "SSC Sub-Inspector Delhi Police and CAPFs 2026 Paper-I tentative answer keys — challenge window closed 18 December 2026",
       "cat": "Answer Key",
       "board": "SSC",
-      "url": "https://ssc.gov.in/home/notice-board",
+      "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/SICPO_2026_P1_Tentative_asnwer_key_15122026.pdf",
       "date": "15-12-2026"
     },
     {
@@ -644,34 +672,6 @@
     },
     {
       "title": "Assistant Director Grade-I (IEDS), Chemical — recruitment test result",
-      "cat": "Results",
-      "board": "UPSC",
-      "url": "https://cms.upsc.gov.in/recruitment-tests/results/",
-      "date": "18-12-2026"
-    },
-    {
-      "title": "Assistant Director Grade-I (IEDS), Leather & Footwear — recruitment test result",
-      "cat": "Results",
-      "board": "UPSC",
-      "url": "https://cms.upsc.gov.in/recruitment-tests/results/",
-      "date": "18-12-2026"
-    },
-    {
-      "title": "Assistant Director Grade-I (IEDS), Hosiery — recruitment test result",
-      "cat": "Results",
-      "board": "UPSC",
-      "url": "https://cms.upsc.gov.in/recruitment-tests/results/",
-      "date": "18-12-2026"
-    },
-    {
-      "title": "Assistant Director Grade-I (IEDS), Food — recruitment test result",
-      "cat": "Results",
-      "board": "UPSC",
-      "url": "https://cms.upsc.gov.in/recruitment-tests/results/",
-      "date": "18-12-2026"
-    },
-    {
-      "title": "Assistant Director Grade-II (IEDS), Leather & Footwear — recruitment test result",
       "cat": "Results",
       "board": "UPSC",
       "url": "https://cms.upsc.gov.in/recruitment-tests/results/",
