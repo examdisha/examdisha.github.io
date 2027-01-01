@@ -1,8 +1,15 @@
 {
-  "checked": "2027-01-01T06:42:09Z",
-  "success": 6,
+  "checked": "2027-01-01T12:43:50Z",
+  "success": 5,
   "total": 8,
   "posts": [
+    {
+      "title": "SWAYAM July 2026 semester examination — admit cards released for course IMB26_MG250",
+      "cat": "Admit Card",
+      "board": "NTA",
+      "url": "https://nta.ac.in/Download/Notice/Notice_20270101154558.pdf",
+      "date": "01-01-2027"
+    },
     {
       "title": "IBPS Professor and Deputy Manager – AI Application Developer (regular), advertisement IBPS/2026-27/07 — applications 1–14 January 2027",
       "cat": "Latest Jobs",
@@ -25,7 +32,7 @@
       "date": "16-12-2026"
     },
     {
-      "title": "SSC Grade C Stenographers LDCE 2026 corrigendum — online applications closed; printed applications due 5 January 2027 (specified remote locations 12 January)",
+      "title": "SSC Grade C Stenographers LDCE 2026 — departmental examination; 4 December corrigendum (check latest SSC notice for current deadlines)",
       "cat": "Latest Jobs",
       "board": "SSC",
       "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Corrigendum_English_04122026.pdf",
@@ -622,13 +629,6 @@
       "board": "UPSC",
       "url": "https://www.upsc.gov.in/recruitment-tests/results/?tab=1",
       "date": "16-12-2026"
-    },
-    {
-      "title": "SWAYAM July 2026 semester examination — advance city intimation for course IMB26_MG250 (not admit card)",
-      "cat": "Admit Card",
-      "board": "NTA",
-      "url": "https://nta.ac.in/Download/Notice/Notice_20261227220512.pdf",
-      "date": "27-12-2026"
     },
     {
       "title": "Deputy Commandant 2025 — main list result and cutoff",
