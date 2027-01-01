@@ -1,8 +1,29 @@
 {
-  "checked": "2027-01-01T12:43:50Z",
-  "success": 5,
+  "checked": "2027-01-01T18:42:00Z",
+  "success": 7,
   "total": 8,
   "posts": [
+    {
+      "title": "Contractual Teaching Associate (Raj-CES) 2026 — additional last chance for editing online application form (not a new recruitment)",
+      "cat": "Latest Jobs",
+      "board": "Rajasthan",
+      "url": "https://rssb.rajasthan.gov.in/storage/news_item/1798825655.pdf",
+      "date": "01-01-2027"
+    },
+    {
+      "title": "Forester 2026 — document verification schedule for provisionally selected candidates",
+      "cat": "Results",
+      "board": "Rajasthan",
+      "url": "https://rssb.rajasthan.gov.in/storage/news_item/1798795475.pdf",
+      "date": "23-12-2026"
+    },
+    {
+      "title": "Forester 2026 — document verification schedule and instructions for absent candidates",
+      "cat": "Results",
+      "board": "Rajasthan",
+      "url": "https://rssb.rajasthan.gov.in/storage/news_item/1798795831.pdf",
+      "date": "22-12-2026"
+    },
     {
       "title": "SWAYAM July 2026 semester examination — admit cards released for course IMB26_MG250",
       "cat": "Admit Card",
@@ -32,7 +53,7 @@
       "date": "16-12-2026"
     },
     {
-      "title": "SSC Grade C Stenographers LDCE 2026 — departmental examination; 4 December corrigendum (check latest SSC notice for current deadlines)",
+      "title": "SSC Grade C Stenographers LDCE 2026 — online applications closed 22 December 2026; printed application deadline 5 January 2027 (12 January for specified remote locations), per 4 December corrigendum",
       "cat": "Latest Jobs",
       "board": "SSC",
       "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Corrigendum_English_04122026.pdf",
@@ -317,7 +338,7 @@
       "date": "24-12-2026"
     },
     {
-      "title": "UPSC Recruitment Advertisement 15/2026 — applications close 1 January 2027",
+      "title": "UPSC Recruitment Advertisement 15/2026 — applications closed 1 January 2027",
       "cat": "Latest Jobs",
       "board": "UPSC",
       "url": "https://www.upsc.gov.in/uploads/2026/12/AdvtNo-15-2026-Engl-111226.pdf",
@@ -656,26 +677,6 @@
       "board": "RPSC",
       "url": "https://rpsc.rajasthan.gov.in/viewcommon?Pie=305&Slice=RL",
       "date": "23-12-2026"
-    },
-    {
-      "title": "CUET PG 2027 — Aadhaar, UDID and category certificate advisory before application",
-      "cat": "Admissions",
-      "board": "NTA",
-      "url": "https://nta.ac.in/Download/Notice/Notice_20261216132607.pdf"
-    },
-    {
-      "title": "JEE Main 2027 Session 1 — candidature withdrawal with partial refund (window closed 28 December 2026)",
-      "cat": "Admissions",
-      "board": "NTA",
-      "url": "https://nta.ac.in/Download/Notice/Notice_20261224183448.pdf",
-      "date": "24-12-2026"
-    },
-    {
-      "title": "Assistant Director Grade-I (IEDS), Chemical — recruitment test result",
-      "cat": "Results",
-      "board": "UPSC",
-      "url": "https://cms.upsc.gov.in/recruitment-tests/results/",
-      "date": "18-12-2026"
     }
   ]
 }
