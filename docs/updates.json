@@ -1,8 +1,22 @@
 {
-  "checked": "2027-01-01T18:42:00Z",
-  "success": 7,
+  "checked": "2027-01-02T12:49:24Z",
+  "success": 5,
   "total": 8,
   "posts": [
+    {
+      "title": "JEE Main 2027 Session 1 — eligible candidates not allotted first or second preferred exam city may choose another city until 4 January 2027, 11:50 PM",
+      "cat": "Admissions",
+      "board": "NTA",
+      "url": "https://nta.ac.in/Download/Notice/Notice_20270102133534.pdf",
+      "date": "02-01-2027"
+    },
+    {
+      "title": "UPSC Combined Geo-Scientist Preliminary Examination 2027 — e-admit cards released; examination 10 January 2027",
+      "cat": "Admit Card",
+      "board": "UPSC",
+      "url": "https://www.upsc.gov.in/uploads/2027/01/e-ACNotice-CGSPE-Engl-01012027.pdf",
+      "date": "01-01-2027"
+    },
     {
       "title": "Contractual Teaching Associate (Raj-CES) 2026 — additional last chance for editing online application form (not a new recruitment)",
       "cat": "Latest Jobs",
@@ -188,25 +202,11 @@
       "date": "30-12-2026"
     },
     {
-      "title": "Vice Principal / Superintendent ITI 2024 — marks published",
-      "cat": "Results",
-      "board": "RPSC",
-      "url": "https://rpsc.rajasthan.gov.in/viewcommon?Slice=RL",
-      "date": "30-12-2026"
-    },
-    {
       "title": "India Post — state-wise preference from selected LDC candidates in Postal Accounts Offices through SSC CHSLE 2025 (post-selection notice, not a new opening)",
       "cat": "Results",
       "board": "India Post",
       "url": "https://www.indiapost.gov.in/vacancies/recruitments",
       "date": "23-12-2026"
-    },
-    {
-      "title": "RPSC Assistant Professor Sanskrit, College Education — interview letter (Advertisement 10/2025-26)",
-      "cat": "Admit Card",
-      "board": "RPSC",
-      "url": "https://rpsc.rajasthan.gov.in/viewcommon?LinkType=I&Slice=EL",
-      "date": "29-12-2026"
     },
     {
       "title": "Oriental Insurance Administrative Officers Scale I — registration closes 12 January 2027",
@@ -277,13 +277,6 @@
       "date": "23-12-2026"
     },
     {
-      "title": "Sub Inspector / Platoon Commander 2025 — interview letter through Phase V",
-      "cat": "Admit Card",
-      "board": "RPSC",
-      "url": "https://rpsc.rajasthan.gov.in/viewcommon?LinkType=I&Slice=EL",
-      "date": "28-12-2026"
-    },
-    {
       "title": "CMAT 2027 — correction window closed 31 December 2026; examination 11 February 2027",
       "cat": "Admissions",
       "board": "NTA",
@@ -299,27 +292,6 @@
     {
       "title": "Assistant Engineer Combined Competitive Mains Exam 2024 — result preamble",
       "cat": "Results",
-      "board": "RPSC",
-      "url": "https://rpsc.rajasthan.gov.in/",
-      "date": "28-12-2026"
-    },
-    {
-      "title": "PTI and Librarian (Sanskrit College Education) 2024 — Librarian main list result and cutoff",
-      "cat": "Results",
-      "board": "RPSC",
-      "url": "https://rpsc.rajasthan.gov.in/",
-      "date": "28-12-2026"
-    },
-    {
-      "title": "PTI and Librarian (Sanskrit College Education) 2024 — Librarian reserve list result and cutoff",
-      "cat": "Results",
-      "board": "RPSC",
-      "url": "https://rpsc.rajasthan.gov.in/",
-      "date": "28-12-2026"
-    },
-    {
-      "title": "School Lecturer Special Education 2026 — reopening of objections to model answer keys for Papers I and II",
-      "cat": "Answer Key",
       "board": "RPSC",
       "url": "https://rpsc.rajasthan.gov.in/",
       "date": "28-12-2026"
@@ -366,25 +338,11 @@
       "date": "18-12-2026"
     },
     {
-      "title": "Assistant Director Grade-I (IEDS), Metal Finishing — recruitment test result",
-      "cat": "Results",
-      "board": "UPSC",
-      "url": "https://cms.upsc.gov.in/recruitment-tests/results/",
-      "date": "18-12-2026"
-    },
-    {
       "title": "Senior Secretariat Assistant / UDC LDCE 2025 — Paper-I of Part I result",
       "cat": "Results",
       "board": "SSC",
       "url": "https://ssc.gov.in/home/candidate-result?pfrom=news",
       "date": "16-12-2026"
-    },
-    {
-      "title": "Combined Hindi Translators Examination 2025 — final result",
-      "cat": "Results",
-      "board": "SSC",
-      "url": "https://ssc.gov.in/home/candidate-result?pfrom=news",
-      "date": "14-12-2026"
     },
     {
       "title": "CHSL 2025 Tier-II — final answer keys and marks (access window closed 16 December 2026)",
@@ -415,39 +373,11 @@
       "date": "25-12-2026"
     },
     {
-      "title": "RRB CEN 06/2026 — e-call letters notice",
-      "cat": "Admit Card",
-      "board": "Railway",
-      "url": "https://rrb.indianrailways.gov.in/ajmer",
-      "date": "19-12-2026"
-    },
-    {
-      "title": "RRB Ajmer CEN 04/2026 — exam results",
-      "cat": "Results",
-      "board": "Railway",
-      "url": "https://rrb.indianrailways.gov.in/ajmer",
-      "date": "21-12-2026"
-    },
-    {
-      "title": "RRB Ajmer CEN 03/2026 — exam results",
-      "cat": "Results",
-      "board": "Railway",
-      "url": "https://rrb.indianrailways.gov.in/ajmer",
-      "date": "19-12-2026"
-    },
-    {
       "title": "RRB Chennai CEN 06/2025 — exam results",
       "cat": "Results",
       "board": "Railway",
       "url": "https://rrb.indianrailways.gov.in/chennai",
       "date": "22-12-2026"
-    },
-    {
-      "title": "RRB CEN 05/2026 — objection tracker notice (check availability)",
-      "cat": "Answer Key",
-      "board": "Railway",
-      "url": "https://rrb.indianrailways.gov.in/ajmer",
-      "date": "08-12-2026"
     },
     {
       "title": "Canara Bank — Internal Ombudsman और Chief Digital Officer भर्ती (registration closes 14 January 2027)",
@@ -498,46 +428,11 @@
       "url": "https://ibpsreg.ibps.in/sbirajmoct26/"
     },
     {
-      "title": "Senior Teacher Secondary Education 2025 Social Science — provisional eligibility result for one candidate",
-      "cat": "Results",
-      "board": "RPSC",
-      "url": "https://rpsc.rajasthan.gov.in/",
-      "date": "24-12-2026"
-    },
-    {
       "title": "Assistant Professor College Education 2025 Music Vocal — result",
       "cat": "Results",
       "board": "RPSC",
       "url": "https://rpsc.rajasthan.gov.in/viewcommon?Pie=347&Slice=RL",
       "date": "24-12-2026"
-    },
-    {
-      "title": "Assistant Professor College Education 2025 Accounts and Business Statistics — main list and cutoff",
-      "cat": "Results",
-      "board": "RPSC",
-      "url": "https://rpsc.rajasthan.gov.in/viewcommon?Pie=347&Slice=RL",
-      "date": "24-12-2026"
-    },
-    {
-      "title": "Inspector of Factories 2025 Chemical — provisional eligibility result and cutoff",
-      "cat": "Results",
-      "board": "RPSC",
-      "url": "https://rpsc.rajasthan.gov.in/",
-      "date": "23-12-2026"
-    },
-    {
-      "title": "Vice Principal / Superintendent ITI 2024 — main list and cutoff",
-      "cat": "Results",
-      "board": "RPSC",
-      "url": "https://rpsc.rajasthan.gov.in/",
-      "date": "22-12-2026"
-    },
-    {
-      "title": "Rajasthan State and Subordinate Services Combined Exam 2026 — prelims result and cutoff for mains",
-      "cat": "Results",
-      "board": "RPSC",
-      "url": "https://rpsc.rajasthan.gov.in/",
-      "date": "21-12-2026"
     },
     {
       "title": "Rajasthan State and Subordinate Services Combined Preliminary Exam 2026 — final answer key",
@@ -547,28 +442,7 @@
       "date": "22-12-2026"
     },
     {
-      "title": "School Lecturer Special Education 2026 Paper-I General Studies — model answer key",
-      "cat": "Answer Key",
-      "board": "RPSC",
-      "url": "https://rpsc.rajasthan.gov.in/viewcommon?Slice=AK",
-      "date": "21-12-2026"
-    },
-    {
-      "title": "School Lecturer Special Education 2026 Paper-II — model answer key",
-      "cat": "Answer Key",
-      "board": "RPSC",
-      "url": "https://rpsc.rajasthan.gov.in/viewcommon?Slice=AK",
-      "date": "21-12-2026"
-    },
-    {
       "title": "Rajasthan State and Subordinate Services Combined Mains 2026 — Hindi syllabus",
-      "cat": "Syllabus",
-      "board": "RPSC",
-      "url": "https://rpsc.rajasthan.gov.in/viewcommon?Slice=SL",
-      "date": "09-01-2026"
-    },
-    {
-      "title": "Rajasthan State and Subordinate Services Combined Mains 2026 — English syllabus",
       "cat": "Syllabus",
       "board": "RPSC",
       "url": "https://rpsc.rajasthan.gov.in/viewcommon?Slice=SL",
@@ -650,20 +524,6 @@
       "board": "UPSC",
       "url": "https://www.upsc.gov.in/recruitment-tests/results/?tab=1",
       "date": "16-12-2026"
-    },
-    {
-      "title": "Deputy Commandant 2025 — main list result and cutoff",
-      "cat": "Results",
-      "board": "RPSC",
-      "url": "https://rpsc.rajasthan.gov.in/",
-      "date": "22-12-2026"
-    },
-    {
-      "title": "Assistant Professor College Education 2025 Accounts and Business Statistics — reserve list and cutoff",
-      "cat": "Results",
-      "board": "RPSC",
-      "url": "https://rpsc.rajasthan.gov.in/viewcommon?Pie=347&Slice=RL",
-      "date": "24-12-2026"
     },
     {
       "title": "Direct Recruitment of Various Posts (Advertisement No. RECTT/2/NSC/2026) — registration closes 8 January 2027",
